@@ -1,0 +1,39 @@
+# Node dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Prisma generated files (adjust if you use different folder)
+src/generated/prisma/
+
+# Sensitive files
+dbsenha.txt
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.njsproj
+*.sln
+*.sw?
+
+# PM2 logs (if using)
+pids/
+*.pid
+*.pid.lock
